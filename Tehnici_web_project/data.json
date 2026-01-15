@@ -1,0 +1,12 @@
+{
+  "users": [
+    { "username": "admin", "password": "123", "bestWpm": 100 },
+    { "username": "player1", "password": "abc", "bestWpm": 60 }
+  ],
+  "raceTexts": [
+    "Viteza nu este totul, precizia este cea care face diferenta in programare.",
+    "Un algoritm eficient este ca o masina de curse bine reglata.",
+    "JavaScript este motorul care pune in miscare web-ul modern."
+  ],
+  "trainingLevels": ["enit", "enitrl", "enitrlsa", "enitrlsauo"]
+}

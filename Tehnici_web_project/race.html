@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1200">
+    <title>NeedForTypeSpeed - Test</title>
+    <link rel="stylesheet" href="race.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">NeedForTypeSpeed</div>
+           <ul class="nav-links">
+    <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+    <li><a href="race.html" data-i18n="nav_race">Race</a></li>
+    <li><a href="training.html" data-i18n="nav_training">Training</a></li>
+    <li><a href="settings.html" data-i18n="nav_settings">Settings</a></li>
+</ul>
+        </nav>
+    </header>
+
+    <main class="test-container">
+        <section class="text-section">
+            <p class="test-text">This is the sentence you have to type.</p>
+        </section>
+
+       <section class="input-section">
+    <canvas id="raceCanvas" width="800" height="150" style="background: transparent; width: 100%; border-radius: 6px; border: 1px solid var(--border-color);"></canvas>
+
+    <input type="text" placeholder="Type here to start race..." autocomplete="off">
+</section>
+        <aside class="stats-section">
+            <p>WPM: 0</p>
+            <p>Accuracy: 0%</p>
+            <p>Time: 0s</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p> 2025 NeedForTypeSpeed</p>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,274 @@
+:root {
+    /* DEFAULT (DARK) */
+    --bg-color: #000;
+    --card-bg: #111;
+    --text-color: #fff;
+    --accent-color: #00bfff; /* Albastru */
+    --highlight-color: #ff69b4; /* Roz */
+    --border-color: #333;
+    --nav-bg: #111;
+}
+
+/* TEMA LIGHT - Totul devine alb/gri deschis */
+body.light-theme {
+    --bg-color: #f4f4f4;
+    --card-bg: #ffffff;
+    --text-color: #111;
+    --accent-color: #007acc; /* Albastru mai închis */
+    --highlight-color: #d32f2f; /* Roșu */
+    --border-color: #ccc;
+    --nav-bg: #e0e0e0;
+}
+
+/* TEMA NEON - Contrast puternic */
+body.neon-theme {
+    --bg-color: #050505;
+    --card-bg: #0a0a0a;
+    --text-color: #0f0; /* Text verde matricial */
+    --accent-color: #f0f; /* Mov neon */
+    --highlight-color: #ff0; /* Galben neon */
+    --border-color: #f0f;
+    --nav-bg: #000;
+}
+
+/* Aplicare variabile */
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s; /* Tranziție fină */
+}
+
+header, footer, .feature-card, .test-text, .keyboard-container, input[type="text"] {
+    background-color: var(--card-bg) !important;
+    color: var(--text-color) !important;
+    border-color: var(--border-color) !important;
+}
+
+nav, .nav-links {
+    background-color: var(--nav-bg);
+}
+
+a {
+    color: var(--accent-color) !important;
+}
+
+/* Stil pentru elementul activ din setări */
+.setting-option.active {
+    background-color: var(--accent-color) !important;
+    color: var(--bg-color) !important;
+    font-weight: bold;
+    border: 2px solid var(--text-color);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #111;
+    padding: 15px 0;
+}
+
+nav {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    color: #00bfff;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #00bfff;
+    transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #ff69b4;
+}
+
+.main-content {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 10px;
+    color: #00bfff;
+}
+
+p {
+    margin-bottom: 30px;
+    color: #ccc;
+}
+
+.keyboard-container {
+    background-color: #222;
+    padding: 25px;
+    border-radius: 10px;
+    display: inline-block;
+    border: 2px solid #333;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 8px;
+    gap: 6px;
+}
+
+.key {
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    background-color: #333;
+    color: #fff;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    transition: 0.2s;
+    user-select: none;
+}
+
+
+.key:nth-of-type(odd) {
+    background-color: #00bfff;
+    color: #000;
+}
+
+.key:nth-of-type(even) {
+    background-color: #ff69b4;
+    color: #000;
+}
+
+.key:hover {
+    transform: scale(1.1);
+    background-color: #ffcc00;
+    z-index: 10;
+}
+
+.backspace {
+    width: 100px;
+}
+
+.tab {
+    width: 70px;
+}
+
+.caps {
+    width: 80px;
+}
+
+.enter {
+    width: 90px;
+}
+
+.shift {
+    width: 100px;
+}
+
+.space {
+    width: 400px;
+    background-color: #ff69b4;
+}
+
+footer {
+    background-color: #111;
+    padding: 20px;
+    text-align: center;
+    margin-top: auto;
+    border-top: 2px solid #ffcc00;
+}
+
+
+@media (max-width: 768px) {
+    
+    .nav-links, .features, .options, .row {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+    }
+    
+    
+    .dropdown-content {
+        position: absolute !important;
+    }
+    
+    
+    .dropbtn {
+        display: block !important;
+    }
+}
+/* Containerul barei */
+.progression-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px; /* Spațiu mic între litere */
+    max-width: 900px;
+    margin: 0 auto 30px auto;
+    padding: 15px;
+    background-color: transparent; /* Fără fundal la container, ca să fie curat */
+}
+
+/* Pătrățelul individual */
+.prog-char {
+    width: 35px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 6px;
+    text-transform: uppercase;
+    background-color: #2a2a2a; /* Gri închis pentru LOCKED */
+    color: #555;
+    transition: all 0.3s ease;
+    border: 1px solid #444;
+    font-family: 'Courier New', monospace;
+}
+
+/* LITERĂ DEBLOCATĂ (Verde) */
+.prog-char.unlocked {
+    background-color: #2ea043; /* Verdele Keybr */
+    color: #fff;
+    border-color: #2ea043;
+    box-shadow: 0 0 8px rgba(46, 160, 67, 0.3);
+}
+
+/* LITERĂ CURENTĂ (Ținta - chenar alb) */
+.prog-char.current-target {
+    background-color: #2a2a2a;
+    color: #fff;
+    border: 2px solid #fff; /* Chenar alb gros */
+    transform: scale(1.15);
+    z-index: 10;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+}

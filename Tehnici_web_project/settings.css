@@ -1,0 +1,191 @@
+:root {
+    /* DEFAULT (DARK) */
+    --bg-color: #000;
+    --card-bg: #111;
+    --text-color: #fff;
+    --accent-color: #00bfff; /* Albastru */
+    --highlight-color: #ff69b4; /* Roz */
+    --border-color: #333;
+    --nav-bg: #111;
+}
+
+/* TEMA LIGHT - Totul devine alb/gri deschis */
+body.light-theme {
+    --bg-color: #f4f4f4;
+    --card-bg: #ffffff;
+    --text-color: #111;
+    --accent-color: #007acc; /* Albastru mai închis */
+    --highlight-color: #d32f2f; /* Roșu */
+    --border-color: #ccc;
+    --nav-bg: #e0e0e0;
+}
+
+/* TEMA NEON - Contrast puternic */
+body.neon-theme {
+    --bg-color: #050505;
+    --card-bg: #0a0a0a;
+    --text-color: #0f0; /* Text verde matricial */
+    --accent-color: #f0f; /* Mov neon */
+    --highlight-color: #ff0; /* Galben neon */
+    --border-color: #f0f;
+    --nav-bg: #000;
+}
+
+/* Aplicare variabile */
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s; /* Tranziție fină */
+}
+
+header, footer, .feature-card, .test-text, .keyboard-container, input[type="text"] {
+    background-color: var(--card-bg) !important;
+    color: var(--text-color) !important;
+    border-color: var(--border-color) !important;
+}
+
+nav, .nav-links {
+    background-color: var(--nav-bg);
+}
+
+a {
+    color: var(--accent-color) !important;
+}
+
+/* Stil pentru elementul activ din setări */
+.setting-option.active {
+    background-color: var(--accent-color) !important;
+    color: var(--bg-color) !important;
+    font-weight: bold;
+    border: 2px solid var(--text-color);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    color: #fff;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #111;
+    padding: 15px 0;
+}
+
+nav {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    color: #00bfff;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #00bfff;
+    transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #ff69b4;
+}
+
+section {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.settings-container h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #fff;
+}
+
+.setting-group {
+    margin-bottom: 30px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 20px;
+}
+
+.setting-group h2 {
+    margin-bottom: 15px;
+    color: #ffcc00;
+}
+
+.options {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.setting-option {
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    text-align: center;
+    background-color: #222;
+    color: #fff;
+    border: 1px solid #444;
+}
+
+.setting-option:hover {
+    background-color: #00bfff;
+    color: #000;
+    border-color: #00bfff;
+}
+
+footer {
+    background-color: #111;
+    color: #fff;
+    padding: 30px 0;
+    text-align: center;
+    border-top: 3px solid #ffcc00;
+    margin-top: auto;
+}
+
+
+@media (max-width: 768px) {
+
+    .nav-links,
+    .features,
+    .options,
+    .row {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+    }
+
+
+    .dropdown-content {
+        position: absolute !important;
+    }
+
+
+    .dropbtn {
+        display: block !important;
+    }
+}
